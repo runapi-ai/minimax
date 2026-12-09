@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.1.3](https://github.com/runapi-ai/minimax/releases/tag/v0.1.3) - 2026-12-09
+
+### Changed
+- Reference the MiniMax H3 skill alongside Hailuo for media generation and document OpenAI Responses in compatibility protocols.
+
+
 ## [v0.1.2](https://github.com/runapi-ai/minimax/releases/tag/v0.1.2) - 2026-08-12
 
 ### Changed

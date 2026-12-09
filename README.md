@@ -108,7 +108,7 @@ Get a RunAPI API Key at <https://runapi.ai/api_keys>.
   commits or shell history.
 - Stream long responses (`stream: true`) so the agent can release the
   terminal/IO loop early.
-- This skill is for MiniMax text models. Use the Hailuo skill for video.
+- This skill is for MiniMax text models. Use the Hailuo or MiniMax H3 skills for video and image generation.
 - For pricing, rate-limit, and commercial-usage answers, link to
   <https://runapi.ai/models/minimax> rather than this README.
 
