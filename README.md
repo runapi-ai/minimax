@@ -87,6 +87,7 @@ Get a RunAPI API Key at <https://runapi.ai/api_keys>.
 
 | Model ID | Notes |
 |---|---|
+| `MiniMax-M4` | — |
 | `MiniMax-M3` | Latest MiniMax text chat |
 | `MiniMax-M2.7` | MiniMax M2.7 compatibility |
 | `MiniMax-M2.7-highspeed` | Faster MiniMax M2.7 requests |
@@ -115,3 +116,9 @@ Get a RunAPI API Key at <https://runapi.ai/api_keys>.
 ## License
 
 Licensed under the Apache License, Version 2.0.
+
+## MiniMax-M4
+
+Use `MiniMax-M4` for text Chat Completions, streaming, reasoning, function tools and structured output. Responses, Anthropic Messages and Gemini contents use basic text compatibility bridges; images and hosted tools are unavailable on this model. Read the current capability contract before moving protocol-specific controls between clients.
+
+[Pricing](https://runapi.ai/models/minimax/m4)

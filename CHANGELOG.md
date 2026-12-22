@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.1.4](https://github.com/runapi-ai/minimax/releases/tag/v0.1.4) - 2026-12-22
+
+### Added
+- Add MiniMax-M4 text model discovery with Chat Completions and basic text compatibility protocols.
+
+
 ## [v0.1.3](https://github.com/runapi-ai/minimax/releases/tag/v0.1.3) - 2026-12-09
 
 ### Changed
